@@ -1,0 +1,90 @@
+{
+  "users": [
+    {
+      "id": "u_mqjlx9lc7st59",
+      "nombre": "Luis Fernando",
+      "email": "lysmol@hotmail.com",
+      "telefono": "3128429885",
+      "passwordHash": "$2b$10$RXpctrOCn5BsZPw6meX6vuMIPTPyGml4ep.78CjupHSgSiGzswAc6",
+      "creadoEn": "2026-06-18T14:40:32.208Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "t_mqjlz259c67qm",
+      "userId": "u_mqjlx9lc7st59",
+      "clienteNombre": "Luis Fernando",
+      "clienteEmail": "lysmol@hotmail.com",
+      "clienteTelefono": "3128429885",
+      "fecha": "2026-06-23",
+      "hora": "10:30",
+      "servicioId": "corte",
+      "servicioNombre": "Corte clásico",
+      "precio": 25000,
+      "notas": "",
+      "estado": "confirmado",
+      "creadoEn": "2026-06-18T14:41:55.869Z"
+    },
+    {
+      "id": "t_mqjm4fb2xozhk",
+      "userId": "u_mqjlx9lc7st59",
+      "clienteNombre": "Luis Fernando",
+      "clienteEmail": "lysmol@hotmail.com",
+      "clienteTelefono": "3128429885",
+      "fecha": "2026-06-22",
+      "hora": "15:30",
+      "servicioId": "corte",
+      "servicioNombre": "Corte clásico",
+      "precio": 25000,
+      "notas": "Carlos es gay",
+      "estado": "cancelado",
+      "creadoEn": "2026-06-18T14:46:06.206Z",
+      "canceladoEn": "2026-06-18T14:47:35.048Z"
+    },
+    {
+      "id": "t_mqk6tic9luvef",
+      "userId": "u_mqjlx9lc7st59",
+      "clienteNombre": "Luis Fernando",
+      "clienteEmail": "lysmol@hotmail.com",
+      "clienteTelefono": "3128429885",
+      "fecha": "2026-06-23",
+      "hora": "11:30",
+      "servicioId": "afeitado",
+      "servicioNombre": "Afeitado clásico a navaja",
+      "precio": 30000,
+      "notas": "Jhonatan es gay",
+      "estado": "confirmado",
+      "creadoEn": "2026-06-19T00:25:28.857Z"
+    }
+  ],
+  "services": [
+    {
+      "id": "corte",
+      "nombre": "Corte clásico",
+      "duracionMin": 30,
+      "precio": 25000
+    },
+    {
+      "id": "corte-barba",
+      "nombre": "Corte + Barba",
+      "duracionMin": 45,
+      "precio": 38000
+    },
+    {
+      "id": "barba",
+      "nombre": "Arreglo de barba",
+      "duracionMin": 20,
+      "precio": 18000
+    },
+    {
+      "id": "afeitado",
+      "nombre": "Afeitado clásico a navaja",
+      "duracionMin": 30,
+      "precio": 30000
+    }
+  ],
+  "barbero": {
+    "nombre": "Don Mauricio",
+    "email": "mauricio.barberia.demo@gmail.com"
+  }
+}
